@@ -17,7 +17,7 @@ static const char* kClassNames[] = {
 };
 static constexpr int kNumClasses = sizeof(kClassNames) / sizeof(kClassNames[0]);
 
-// Center crop inside QVGA (320x240): 160x160 -> x=[80..240), y=[40..200)
+// Center crop inside VGA (640x480): 320x320 -> x=[160..480), y=[80..400)
 static constexpr int kCropX0   = 80;
 static constexpr int kCropY0   = 40;
 static constexpr int kCropSize = 160;

@@ -29,7 +29,7 @@ static constexpr int kImgWidth  = 64;
 static constexpr int kImgHeight = 64;
 static constexpr int kChannels  = 3;  // 3 for RGB, 1 for Grayscale
 
-// Center crop box inside QVGA (320x240): 224x224 centered -> x=[48..272), y=[8..232)
+// Center crop box inside VGA (640x480): 224x224 centered -> x=[48..272), y=[8..232)
 static constexpr int kCropX0   = 80;
 static constexpr int kCropY0   = 40;
 static constexpr int kCropSize = 160;
@@ -118,7 +118,7 @@ bool init_camera() {
   config.pin_pwdn     = PWDN_GPIO_NUM;
   config.pin_reset    = RESET_GPIO_NUM;
   config.xclk_freq_hz = 20000000;
-  config.frame_size   = FRAMESIZE_QVGA;  // 320x240
+  config.frame_size   = FRAMESIZE_VGA;  // 640x480
   config.pixel_format = (kChannels == 3) ? PIXFORMAT_RGB565 : PIXFORMAT_GRAYSCALE;
   config.grab_mode    = CAMERA_GRAB_LATEST;
   config.fb_location  = CAMERA_FB_IN_PSRAM;

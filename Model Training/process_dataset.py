@@ -5,20 +5,16 @@ from PIL import Image, ImageFilter
 import numpy as np
 
 # --- CONFIGURATION ---
-RAW_DATA_DIR = "./Datasets/Source/Alfabeto em libras.v6i.voc"         # Folder containing .jpg and .xml files
-OUTPUT_DIR = "./Datasets/Processed/cropped_dataset_64x64_RGB"         # Base destination folder organized by class
-SUB_DIRS = ["/train", "/test", "/valid"]
-TARGET_SIZE = (64, 64)                # Final CNN input resolution
-PADDING_RATIO = 0.05                  # Margin around the hand bounding box
+RAW_DATA_DIR = "./Datasets/Source/Brazilian-Sign-Language-Alphabet-Dataset"         # Folder containing .jpg and .xml files
+OUTPUT_DIR = "./Datasets/Processed/BSLAD_dataset_96x96_RGB_NP"         # Base destination folder organized by class
+SUB_DIRS = ["/A", "/B", "/C", "/D", "/E", "/I", "/L", "/M", "/N", "/O", "/R", "/S", "/U", "/V", "/W"]
+TARGET_SIZE = (96, 96)                # Final CNN input resolution
+PADDING_RATIO = 0.1                  # Margin around the hand bounding box
 CONVERT_GRAYSCALE = False             # True for Grayscale, False for RGB
-
-# --- BMP CAPTURE DATASET CONFIGURATION ---
-BMP_RAW_DATA_DIR = "./Datasets/Source/ESP32 Captures"      # Folder containing A_***.bmp files
-BMP_OUTPUT_DIR = "./Datasets/Processed/esp32_bmp_64x64_RGB"    # Base output folder organized by label
-BMP_SUB_DIRS = [""]                                          # Use [""] for flat folder, or ["/train", "/test", "/valid"]
+PRESERVE_PROPORTIONS = False          # Preserve hand proportions for bounding box
 
 # --- SKIN MASK TOGGLE ---
-ENABLE_SKIN_MASK = True                                     # Toggle True/False for erasing background 
+ENABLE_SKIN_MASK = False                                     # Toggle True/False for erasing background 
 
 
 def apply_skin_mask(rgb_img: Image.Image) -> Image.Image:
@@ -42,16 +38,6 @@ def apply_skin_mask(rgb_img: Image.Image) -> Image.Image:
     rgb_arr = np.asarray(rgb_ensure, dtype=np.uint8).copy()
     rgb_arr[~mask_bool] = 0
     return Image.fromarray(rgb_arr, mode="RGB")
-
-
-def extract_bmp_label(bmp_path: Path) -> str:
-    stem = bmp_path.stem
-    if "_" in stem:
-        prefix = stem.split("_", 1)[0].strip()
-        if prefix:
-            return prefix
-    parent = bmp_path.parent.name.strip()
-    return parent if parent else "UNKNOWN"
 
 
 def process_voc_dataset(subdir="", skin_mask=None):
@@ -114,18 +100,29 @@ def process_voc_dataset(subdir="", skin_mask=None):
 
                     # 3. Calculate square bounding box + padding
                     # Making the crop square before resizing avoids distorting hand proportions
-                    box_w = xmax - xmin
-                    box_h = ymax - ymin
-                    max_side = max(box_w, box_h)
-                    padded_side = int(max_side * (1.0 + PADDING_RATIO))
+                    crop_xmin=0
+                    crop_ymin=0
+                    crop_xmax=0
+                    crop_ymax=0
+                    if(PRESERVE_PROPORTIONS):
+                        box_w = xmax - xmin
+                        box_h = ymax - ymin
+                        max_side = max(box_w, box_h)
+                        padded_side = int(max_side * (1.0 + PADDING_RATIO))
 
-                    cx = (xmin + xmax) // 2
-                    cy = (ymin + ymax) // 2
+                        cx = (xmin + xmax) // 2
+                        cy = (ymin + ymax) // 2
 
-                    crop_xmin = max(0, cx - padded_side // 2)
-                    crop_ymin = max(0, cy - padded_side // 2)
-                    crop_xmax = min(img_w, cx + padded_side // 2)
-                    crop_ymax = min(img_h, cy + padded_side // 2)
+                        crop_xmin = max(0, cx - padded_side // 2)
+                        crop_ymin = max(0, cy - padded_side // 2)
+                        crop_xmax = min(img_w, cx + padded_side // 2)
+                        crop_ymax = min(img_h, cy + padded_side // 2)
+
+                    else:
+                        crop_xmin=xmin
+                        crop_ymin=ymin
+                        crop_xmax=xmax
+                        crop_ymax=ymax
 
                     # Validate crop dimensions
                     if crop_xmax <= crop_xmin or crop_ymax <= crop_ymin:
@@ -141,7 +138,7 @@ def process_voc_dataset(subdir="", skin_mask=None):
                         resized_img = resized_img.convert("L")
 
                     # 5. Save into class subdirectory (e.g., cropped_dataset_64x64_raw/train/A/...)
-                    class_dir = out_path / label
+                    class_dir = out_path #/ label
                     class_dir.mkdir(parents=True, exist_ok=True)
 
                     out_filename = f"{xml_file.stem}_obj{idx}.png"
@@ -158,57 +155,6 @@ def process_voc_dataset(subdir="", skin_mask=None):
     )
 
 
-def process_bmp_dataset(subdir="", skin_mask=None):
-    use_mask = ENABLE_SKIN_MASK if skin_mask is None else bool(skin_mask)
-    raw_path = Path(BMP_RAW_DATA_DIR + subdir)
-    suffix_tag = "_masked" if use_mask else "_raw"
-    out_path = Path(f"{BMP_OUTPUT_DIR}{suffix_tag}{subdir}")
-    out_path.mkdir(parents=True, exist_ok=True)
-
-    bmp_files = sorted(
-        [p for p in raw_path.rglob("*") if p.is_file() and p.suffix.lower() == ".bmp"]
-    )
-    if not bmp_files:
-        print(f"No .bmp files found in '{raw_path}'.")
-        return
-
-    processed_count = 0
-    skipped_count = 0
-    per_class_counts: dict[str, int] = {}
-
-    for bmp_file in bmp_files:
-        try:
-            with Image.open(bmp_file) as img:
-                work_img = img.convert("RGB")
-                if use_mask:
-                    work_img = apply_skin_mask(work_img)
-
-                resized_img = work_img.resize(TARGET_SIZE, Image.Resampling.LANCZOS)
-                if CONVERT_GRAYSCALE:
-                    resized_img = resized_img.convert("L")
-
-                label = extract_bmp_label(bmp_file)
-                class_dir = out_path / label
-                class_dir.mkdir(parents=True, exist_ok=True)
-
-                idx = per_class_counts.get(label, 0) + 1
-                per_class_counts[label] = idx
-                out_filename = f"{label}_{idx:04d}.png"
-                resized_img.save(class_dir / out_filename)
-                processed_count += 1
-        except Exception as e:
-            print(f"Error processing {bmp_file.name}: {e}")
-            skipped_count += 1
-
-    print(
-        f"Done BMP (skin_mask={use_mask})! Saved {processed_count} images across "
-        f"{len(per_class_counts)} classes to '{out_path}'. (Skipped: {skipped_count})"
-    )
-
-
 if __name__ == "__main__":
     for sd in SUB_DIRS:
         process_voc_dataset(sd, skin_mask=ENABLE_SKIN_MASK)
-
-    for sd in BMP_SUB_DIRS:
-        process_bmp_dataset(sd, skin_mask=ENABLE_SKIN_MASK)
