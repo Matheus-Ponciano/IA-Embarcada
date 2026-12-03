@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>N1_jpg.rf.1568c1c894ccd05b6be500c19bb06741.jpg</filename>
+	<path>N1_jpg.rf.1568c1c894ccd05b6be500c19bb06741.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>N</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>317</xmin>
+			<xmax>493</xmax>
+			<ymin>296</ymin>
+			<ymax>566</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

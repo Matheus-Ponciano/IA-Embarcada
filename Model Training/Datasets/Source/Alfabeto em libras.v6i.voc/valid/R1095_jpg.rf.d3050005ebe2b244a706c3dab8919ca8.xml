@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>R1095_jpg.rf.d3050005ebe2b244a706c3dab8919ca8.jpg</filename>
+	<path>R1095_jpg.rf.d3050005ebe2b244a706c3dab8919ca8.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>R</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>38</xmin>
+			<xmax>641</xmax>
+			<ymin>3</ymin>
+			<ymax>641</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

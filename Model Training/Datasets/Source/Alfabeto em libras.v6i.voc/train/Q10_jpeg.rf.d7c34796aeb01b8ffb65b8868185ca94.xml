@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>Q10_jpeg.rf.d7c34796aeb01b8ffb65b8868185ca94.jpg</filename>
+	<path>Q10_jpeg.rf.d7c34796aeb01b8ffb65b8868185ca94.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Q</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>225</xmin>
+			<xmax>548</xmax>
+			<ymin>63</ymin>
+			<ymax>533</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>20230807_154140_jpg.rf.fa836b5269ab449e0c3896c6efd39325.jpg</filename>
+	<path>20230807_154140_jpg.rf.fa836b5269ab449e0c3896c6efd39325.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>E</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>145</xmin>
+			<xmax>519</xmax>
+			<ymin>217</ymin>
+			<ymax>554</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

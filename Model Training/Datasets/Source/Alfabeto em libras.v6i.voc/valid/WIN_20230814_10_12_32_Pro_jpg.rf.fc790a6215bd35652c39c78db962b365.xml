@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>WIN_20230814_10_12_32_Pro_jpg.rf.fc790a6215bd35652c39c78db962b365.jpg</filename>
+	<path>WIN_20230814_10_12_32_Pro_jpg.rf.fc790a6215bd35652c39c78db962b365.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>K</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>465</xmin>
+			<xmax>602</xmax>
+			<ymin>167</ymin>
+			<ymax>551</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

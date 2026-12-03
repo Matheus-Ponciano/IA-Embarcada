@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>B16_jpeg.rf.b91c121f9d82e967c33432ef7c903773.jpg</filename>
+	<path>B16_jpeg.rf.b91c121f9d82e967c33432ef7c903773.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>B</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>271</xmin>
+			<xmax>551</xmax>
+			<ymin>149</ymin>
+			<ymax>523</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

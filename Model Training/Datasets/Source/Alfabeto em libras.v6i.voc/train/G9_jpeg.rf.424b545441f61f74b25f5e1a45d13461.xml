@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>G9_jpeg.rf.424b545441f61f74b25f5e1a45d13461.jpg</filename>
+	<path>G9_jpeg.rf.424b545441f61f74b25f5e1a45d13461.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>G</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>149</xmin>
+			<xmax>518</xmax>
+			<ymin>122</ymin>
+			<ymax>501</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

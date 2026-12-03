@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>O463_jpg.rf.8261a4cfb004ce5da40a3befa2c37a22.jpg</filename>
+	<path>O463_jpg.rf.8261a4cfb004ce5da40a3befa2c37a22.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>O</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>11</xmin>
+			<xmax>635</xmax>
+			<ymin>10</ymin>
+			<ymax>618</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

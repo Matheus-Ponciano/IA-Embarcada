@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>W110_jpg.rf.b0cd19b9ae5698b47eaada2d96511455.jpg</filename>
+	<path>W110_jpg.rf.b0cd19b9ae5698b47eaada2d96511455.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>W</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>1</xmin>
+			<xmax>641</xmax>
+			<ymin>2</ymin>
+			<ymax>641</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

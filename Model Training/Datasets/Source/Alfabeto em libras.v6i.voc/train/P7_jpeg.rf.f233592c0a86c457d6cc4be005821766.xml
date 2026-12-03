@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>P7_jpeg.rf.f233592c0a86c457d6cc4be005821766.jpg</filename>
+	<path>P7_jpeg.rf.f233592c0a86c457d6cc4be005821766.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>P</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>111</xmin>
+			<xmax>535</xmax>
+			<ymin>129</ymin>
+			<ymax>407</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

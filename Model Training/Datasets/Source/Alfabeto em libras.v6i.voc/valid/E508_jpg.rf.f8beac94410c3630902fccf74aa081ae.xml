@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>E508_jpg.rf.f8beac94410c3630902fccf74aa081ae.jpg</filename>
+	<path>E508_jpg.rf.f8beac94410c3630902fccf74aa081ae.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>E</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>11</xmin>
+			<xmax>641</xmax>
+			<ymin>5</ymin>
+			<ymax>363</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

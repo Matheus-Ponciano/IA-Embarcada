@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>WIN_20230812_12_41_22_Pro_jpg.rf.12491c5e534cc1ee50f2a474fcd43716.jpg</filename>
+	<path>WIN_20230812_12_41_22_Pro_jpg.rf.12491c5e534cc1ee50f2a474fcd43716.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>O</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>119</xmin>
+			<xmax>259</xmax>
+			<ymin>206</ymin>
+			<ymax>437</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

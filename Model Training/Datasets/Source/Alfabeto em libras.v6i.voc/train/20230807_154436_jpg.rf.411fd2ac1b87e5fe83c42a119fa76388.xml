@@ -1,0 +1,16 @@
+<annotation>
+	<folder></folder>
+	<filename>20230807_154436_jpg.rf.411fd2ac1b87e5fe83c42a119fa76388.jpg</filename>
+	<path>20230807_154436_jpg.rf.411fd2ac1b87e5fe83c42a119fa76388.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<metadata>
+	</metadata>
+</annotation>

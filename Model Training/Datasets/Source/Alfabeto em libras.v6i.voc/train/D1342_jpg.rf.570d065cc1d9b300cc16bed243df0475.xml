@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>D1342_jpg.rf.570d065cc1d9b300cc16bed243df0475.jpg</filename>
+	<path>D1342_jpg.rf.570d065cc1d9b300cc16bed243df0475.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>D1</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>9</xmin>
+			<xmax>641</xmax>
+			<ymin>6</ymin>
+			<ymax>592</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

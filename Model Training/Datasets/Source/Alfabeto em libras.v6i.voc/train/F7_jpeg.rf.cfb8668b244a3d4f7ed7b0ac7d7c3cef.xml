@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>F7_jpeg.rf.cfb8668b244a3d4f7ed7b0ac7d7c3cef.jpg</filename>
+	<path>F7_jpeg.rf.cfb8668b244a3d4f7ed7b0ac7d7c3cef.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>F</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>94</xmin>
+			<xmax>580</xmax>
+			<ymin>153</ymin>
+			<ymax>517</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>F19_jpeg.rf.507d6eb6c0f7ea078f0b5487fa7b2111.jpg</filename>
+	<path>F19_jpeg.rf.507d6eb6c0f7ea078f0b5487fa7b2111.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>F</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>190</xmin>
+			<xmax>564</xmax>
+			<ymin>111</ymin>
+			<ymax>533</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

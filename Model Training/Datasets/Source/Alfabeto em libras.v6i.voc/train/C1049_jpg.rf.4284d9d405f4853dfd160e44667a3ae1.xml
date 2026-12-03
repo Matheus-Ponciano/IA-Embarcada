@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>C1049_jpg.rf.4284d9d405f4853dfd160e44667a3ae1.jpg</filename>
+	<path>C1049_jpg.rf.4284d9d405f4853dfd160e44667a3ae1.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>C</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>2</xmin>
+			<xmax>641</xmax>
+			<ymin>3</ymin>
+			<ymax>445</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

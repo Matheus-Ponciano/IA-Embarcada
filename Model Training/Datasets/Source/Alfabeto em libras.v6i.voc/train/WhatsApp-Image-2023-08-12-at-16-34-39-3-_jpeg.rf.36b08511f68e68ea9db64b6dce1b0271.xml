@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>WhatsApp-Image-2023-08-12-at-16-34-39-3-_jpeg.rf.36b08511f68e68ea9db64b6dce1b0271.jpg</filename>
+	<path>WhatsApp-Image-2023-08-12-at-16-34-39-3-_jpeg.rf.36b08511f68e68ea9db64b6dce1b0271.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>V</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>126</xmin>
+			<xmax>553</xmax>
+			<ymin>109</ymin>
+			<ymax>541</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>T6_jpeg.rf.a357b2f1375a1bfaee56318ee2cada2f.jpg</filename>
+	<path>T6_jpeg.rf.a357b2f1375a1bfaee56318ee2cada2f.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>T</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>148</xmin>
+			<xmax>518</xmax>
+			<ymin>165</ymin>
+			<ymax>459</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>
